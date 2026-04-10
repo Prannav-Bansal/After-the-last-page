@@ -463,7 +463,7 @@ const BooksLibrary = ({ currentUser }) => {
                 }}
               />
             )}
-          </>
+          </>  
         )}
 
         {hasNoFilterResults && (
